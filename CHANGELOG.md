@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.20.0-18 (2027/01/01)
+
+* Rebuild Cryptomator 1.20.0 so the installer and archive filenames match the
+  release tag. The 1.20.0-16 assets were labeled 1.20.0-17.
+
 ## 1.20.0-16 (2027/01/01)
 
 * Cryptomator 1.20.0
