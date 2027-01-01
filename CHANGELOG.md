@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.20.0-16 (2027/01/01)
+
+* Cryptomator 1.20.0
+* Portapps 3.20.0
+
 ## 1.15.2-15 (2025/04/06)
 
 * Cryptomator 1.15.2
